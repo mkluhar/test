@@ -1,0 +1,115 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-03-06 11:48 +0530
+NSE: Loaded 158 scripts for scanning.
+NSE: Script Pre-scanning.
+Initiating NSE at 11:48
+Completed NSE at 11:48, 0.00s elapsed
+Initiating NSE at 11:48
+Completed NSE at 11:48, 0.00s elapsed
+Initiating NSE at 11:48
+Completed NSE at 11:48, 0.00s elapsed
+Initiating Parallel DNS resolution of 1 host. at 11:48
+Completed Parallel DNS resolution of 1 host. at 11:48, 0.00s elapsed
+Initiating SYN Stealth Scan at 11:48
+Scanning Mukesh-IT.pil.com (192.168.10.33) [1000 ports]
+Discovered open port 135/tcp on 192.168.10.33
+Discovered open port 139/tcp on 192.168.10.33
+Discovered open port 3389/tcp on 192.168.10.33
+Discovered open port 445/tcp on 192.168.10.33
+Discovered open port 5357/tcp on 192.168.10.33
+Discovered open port 902/tcp on 192.168.10.33
+Discovered open port 912/tcp on 192.168.10.33
+Completed SYN Stealth Scan at 11:48, 0.08s elapsed (1000 total ports)
+Initiating Service scan at 11:48
+Scanning 7 services on Mukesh-IT.pil.com (192.168.10.33)
+Completed Service scan at 11:48, 11.02s elapsed (7 services on 1 host)
+Initiating OS detection (try #1) against Mukesh-IT.pil.com (192.168.10.33)
+Retrying OS detection (try #2) against Mukesh-IT.pil.com (192.168.10.33)
+Retrying OS detection (try #3) against Mukesh-IT.pil.com (192.168.10.33)
+Retrying OS detection (try #4) against Mukesh-IT.pil.com (192.168.10.33)
+Retrying OS detection (try #5) against Mukesh-IT.pil.com (192.168.10.33)
+NSE: Script scanning 192.168.10.33.
+Initiating NSE at 11:48
+Completed NSE at 11:48, 14.28s elapsed
+Initiating NSE at 11:48
+Completed NSE at 11:48, 1.23s elapsed
+Initiating NSE at 11:48
+Completed NSE at 11:48, 0.00s elapsed
+Nmap scan report for Mukesh-IT.pil.com (192.168.10.33)
+Host is up (0.00053s latency).
+Not shown: 993 closed tcp ports (reset)
+PORT     STATE SERVICE         VERSION
+135/tcp  open  msrpc           Microsoft Windows RPC
+139/tcp  open  netbios-ssn     Microsoft Windows netbios-ssn
+445/tcp  open  microsoft-ds?
+902/tcp  open  ssl/vmware-auth VMware Authentication Daemon 1.10 (Uses VNC, SOAP)
+912/tcp  open  vmware-auth     VMware Authentication Daemon 1.0 (Uses VNC, SOAP)
+3389/tcp open  ms-wbt-server
+| ssl-cert: Subject: commonName=Mukesh-IT.pil.com
+| Issuer: commonName=Mukesh-IT.pil.com
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2025-11-24T06:36:26
+| Not valid after:  2026-05-26T06:36:26
+| MD5:     b63b 275b 60a9 f047 04dd b5be c780 0b90
+| SHA-1:   3bda bbed 61c5 952c c9d7 016b 1733 b14f 559d 3d32
+|_SHA-256: 1053 aa91 d33c f283 b15f d5a1 a72d f51c 29e3 9d3b 191f e4eb e4f3 2a78 1880 6e44
+|_ssl-date: TLS randomness does not represent time
+| rdp-ntlm-info: 
+|   Target_Name: PIL
+|   NetBIOS_Domain_Name: PIL
+|   NetBIOS_Computer_Name: MUKESH-IT
+|   DNS_Domain_Name: pil.com
+|   DNS_Computer_Name: Mukesh-IT.pil.com
+|   DNS_Tree_Name: pil.com
+|   Product_Version: 10.0.26100
+|_  System_Time: 2026-03-06T06:18:26+00:00
+5357/tcp open  http            Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-title: Service Unavailable
+|_http-server-header: Microsoft-HTTPAPI/2.0
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port3389-TCP:V=7.98%I=7%D=3/6%Time=69AA71A7%P=i686-pc-windows-windows%r
+SF:(TerminalServerCookie,13,"\x03\0\0\x13\x0e\xd0\0\0\x124\0\x02\?\x08\0\x
+SF:02\0\0\0");
+No exact OS matches for host (If you know what OS is running on it, see https://nmap.org/submit/ ).
+TCP/IP fingerprint:
+OS:SCAN(V=7.98%E=4%D=3/6%OT=135%CT=1%CU=32457%PV=Y%DS=0%DC=L%G=Y%TM=69AA71C
+OS:1%P=i686-pc-windows-windows)SEQ(SP=100%GCD=1%ISR=102%TI=I%CI=I%II=I%SS=S
+OS:%TS=A)SEQ(SP=101%GCD=1%ISR=10C%TI=I%CI=I%II=I%SS=S%TS=A)SEQ(SP=104%GCD=1
+OS:%ISR=10A%TI=I%CI=I%II=I%SS=S%TS=A)SEQ(SP=105%GCD=1%ISR=10B%TI=I%CI=I%II=
+OS:I%SS=S%TS=A)SEQ(SP=108%GCD=1%ISR=10B%TI=I%CI=I%II=I%SS=S%TS=A)OPS(O1=MFF
+OS:D7NW8ST11%O2=MFFD7NW8ST11%O3=MFFD7NW8NNT11%O4=MFFD7NW8ST11%O5=MFFD7NW8ST
+OS:11%O6=MFFD7ST11)WIN(W1=FFFF%W2=FFFF%W3=FFFF%W4=FFFF%W5=FFFF%W6=FFFF)ECN(
+OS:R=Y%DF=Y%T=80%W=FFFF%O=MFFD7NW8NNS%CC=N%Q=)T1(R=Y%DF=Y%T=80%S=O%A=S+%F=A
+OS:S%RD=0%Q=)T2(R=Y%DF=Y%T=80%W=0%S=Z%A=S%F=AR%O=%RD=0%Q=)T3(R=Y%DF=Y%T=80%
+OS:W=0%S=Z%A=O%F=AR%O=%RD=0%Q=)T4(R=Y%DF=Y%T=80%W=0%S=A%A=O%F=R%O=%RD=0%Q=)
+OS:T5(R=Y%DF=Y%T=80%W=0%S=Z%A=S+%F=AR%O=%RD=0%Q=)T6(R=Y%DF=Y%T=80%W=0%S=A%A
+OS:=O%F=R%O=%RD=0%Q=)T7(R=Y%DF=Y%T=80%W=0%S=Z%A=S+%F=AR%O=%RD=0%Q=)U1(R=Y%D
+OS:F=N%T=80%IPL=164%UN=0%RIPL=G%RID=G%RIPCK=Z%RUCK=G%RUD=G)IE(R=Y%DFI=N%T=8
+OS:0%CD=Z)
+
+Uptime guess: 0.083 days (since Fri Mar  6 09:49:28 2026)
+Network Distance: 0 hops
+TCP Sequence Prediction: Difficulty=264 (Good luck!)
+IP ID Sequence Generation: Incremental
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled but not required
+| smb2-time: 
+|   date: 2026-03-06T06:18:28
+|_  start_date: N/A
+
+NSE: Script Post-scanning.
+Initiating NSE at 11:48
+Completed NSE at 11:48, 0.00s elapsed
+Initiating NSE at 11:48
+Completed NSE at 11:48, 0.00s elapsed
+Initiating NSE at 11:48
+Completed NSE at 11:48, 0.00s elapsed
+Read data files from: C:\Program Files (x86)\Nmap
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 37.20 seconds
+           Raw packets sent: 1080 (51.090KB) | Rcvd: 2197 (97.808KB)
